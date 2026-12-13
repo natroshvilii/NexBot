@@ -1,0 +1,395 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NexBot — Digital solutions for your business.">
+    <title>NexBot — Digital Solutions</title>
+
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Georgian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+    <div class="container navigation">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="NexBot">
+        </a>
+
+        <nav id="nav">
+            <a href="#home" data-i18n="home">Home</a>
+            <a href="#services" data-i18n="services">Services</a>
+            <a href="#about" data-i18n="about">About us</a>
+            <a href="#contact" data-i18n="contact">Contact</a>
+        </nav>
+
+        <div class="controls">
+            <button id="language" class="control">
+                ქართული
+            </button>
+
+            <button id="theme" class="control" aria-label="Switch theme">
+                ☾
+            </button>
+
+            <button id="menu" class="control menu"
+                    aria-label="Menu" aria-expanded="false">
+                ☰
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- HOME -->
+
+    <section id="home" class="hero container">
+
+        <div class="hero-content">
+
+                <span class="eyebrow" data-i18n="heroLabel">
+                    DIGITAL SOLUTIONS FOR BUSINESS
+                </span>
+
+            <h1 data-i18n="heroTitle">
+                Technology that works for your business.
+            </h1>
+
+            <p data-i18n="heroDescription">
+                Simplify your daily operations and improve
+                customer communication with NexBot.
+            </p>
+
+            <div class="buttons">
+                <a href="#contact" class="button primary"
+                   data-i18n="getInTouch">
+                    Get in touch
+                </a>
+
+                <a href="#services" class="button secondary"
+                   data-i18n="explore">
+                    Explore services
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <svg viewBox="0 0 500 360"
+                 xmlns="http://www.w3.org/2000/svg"
+                 aria-hidden="true">
+
+                <defs>
+                    <linearGradient id="gradient">
+                        <stop stop-color="#00bce9"/>
+                        <stop offset="1" stop-color="#6845ed"/>
+                    </linearGradient>
+                </defs>
+
+                <g stroke="#8589d5" opacity=".15">
+                    <path d="M0 60 H500 M0 120 H500 M0 180 H500 M0 240 H500 M0 300 H500"/>
+                    <path d="M60 0 V360 M120 0 V360 M180 0 V360 M240 0 V360 M300 0 V360 M360 0 V360 M420 0 V360"/>
+                </g>
+
+                <rect class="diagram-card"
+                      x="35" y="65" width="270" height="230"
+                      rx="18"/>
+
+                <rect x="55" y="85" width="95" height="10"
+                      rx="5" fill="url(#gradient)"/>
+
+                <rect class="diagram-row"
+                      x="55" y="120" width="230" height="42" rx="8"/>
+
+                <rect class="diagram-row"
+                      x="55" y="177" width="230" height="42" rx="8"/>
+
+                <rect class="diagram-row"
+                      x="55" y="234" width="230" height="42" rx="8"/>
+
+                <g fill="#6965e8">
+                    <circle cx="77" cy="141" r="7"/>
+                    <circle cx="77" cy="198" r="7"/>
+                    <circle cx="77" cy="255" r="7"/>
+                </g>
+
+                <g stroke="#9297b8" stroke-width="5"
+                   stroke-linecap="round">
+                    <path d="M100 141 H230"/>
+                    <path d="M100 198 H195"/>
+                    <path d="M100 255 H245"/>
+                </g>
+
+                <path d="M305 180 H340 V95 H365
+                             M340 180 V265 H365"
+                      stroke="#7775e9" stroke-width="2"
+                      fill="none"/>
+
+                <rect x="365" y="55" width="100" height="80"
+                      rx="16" fill="url(#gradient)"/>
+
+                <rect class="diagram-card"
+                      x="365" y="225" width="100" height="80"
+                      rx="16"/>
+
+                <path d="M399 95 L410 106 L432 84"
+                      stroke="white" stroke-width="4"
+                      fill="none" stroke-linecap="round"/>
+
+                <path d="M399 265 L410 276 L432 254"
+                      stroke="#6965e8" stroke-width="4"
+                      fill="none" stroke-linecap="round"/>
+
+            </svg>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section id="services" class="section container">
+
+        <div class="section-heading">
+                <span class="eyebrow" data-i18n="services">
+                    Services
+                </span>
+
+            <h2 data-i18n="servicesTitle">What we do</h2>
+
+            <p data-i18n="servicesDescription">
+                Practical digital solutions designed around
+                your business.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <span class="number">01</span>
+
+                <h3 data-i18n="service1">Chatbots</h3>
+
+                <p data-i18n="service1Description">
+                    Improve customer communication with
+                    automated responses and digital assistants.
+                </p>
+
+                <a href="#contact" data-i18n="learnMore">
+                    Learn more ↗
+                </a>
+            </article>
+
+            <article class="service-card">
+                <span class="number">02</span>
+
+                <h3 data-i18n="service2">Automation</h3>
+
+                <p data-i18n="service2Description">
+                    Reduce repetitive tasks and make your
+                    everyday business processes more efficient.
+                </p>
+
+                <a href="#contact" data-i18n="learnMore">
+                    Learn more ↗
+                </a>
+            </article>
+
+            <article class="service-card">
+                <span class="number">03</span>
+
+                <h3 data-i18n="service3">Custom solutions</h3>
+
+                <p data-i18n="service3Description">
+                    Get digital tools and integrations
+                    tailored to your specific requirements.
+                </p>
+
+                <a href="#contact" data-i18n="learnMore">
+                    Learn more ↗
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="section container">
+
+        <div class="about-panel">
+
+            <div>
+                    <span class="eyebrow" data-i18n="about">
+                        About us
+                    </span>
+
+                <h2 data-i18n="aboutTitle">
+                    Less complexity. More possibilities.
+                </h2>
+            </div>
+
+            <div>
+                <p data-i18n="aboutDescription">
+                    NexBot focuses on making modern technology
+                    accessible and useful for businesses.
+                    Our approach is simple: understand your needs
+                    and build solutions that make a difference.
+                </p>
+
+                <a href="#contact" class="text-link"
+                   data-i18n="getInTouch">
+                    Get in touch
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="section container">
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                    <span class="eyebrow" data-i18n="contact">
+                        Contact
+                    </span>
+
+                <h2 data-i18n="contactTitle">
+                    Let's discuss your project.
+                </h2>
+
+                <p data-i18n="contactDescription">
+                    Have a question or a project in mind?
+                    Send us a message.
+                </p>
+
+                <div class="email-block">
+                    <span data-i18n="emailUs">Email us</span>
+
+                    <a href="mailto:nexbot.ge@gmail.com">
+                        nexbot.ge@gmail.com
+                    </a>
+                </div>
+
+            </div>
+
+            <form id="contact-form"
+                  action="https://formsubmit.co/nexbot.ge@gmail.com"
+                  method="POST">
+
+                <h3 data-i18n="formTitle">
+                    Send a message
+                </h3>
+
+                <input type="hidden" name="_subject"
+                       value="New NexBot inquiry">
+
+                <input type="hidden" name="_template"
+                       value="table">
+
+                <input type="text" name="_honey"
+                       hidden tabindex="-1" autocomplete="off">
+
+                <div class="field">
+                    <label for="name" data-i18n="name">
+                        Full name
+                    </label>
+
+                    <input type="text" id="name" name="name"
+                           data-placeholder="namePlaceholder"
+                           placeholder="Your name"
+                           autocomplete="name"
+                           maxlength="100" required>
+                </div>
+
+                <div class="field">
+                    <label for="email" data-i18n="email">
+                        Email address
+                    </label>
+
+                    <input type="email" id="email" name="email"
+                           placeholder="you@example.com"
+                           autocomplete="email"
+                           maxlength="254" required>
+                </div>
+
+                <div class="field">
+                    <label for="phone" data-i18n="phone">
+                        Phone number (optional)
+                    </label>
+
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="+995"
+                           autocomplete="tel" maxlength="30">
+                </div>
+
+                <div class="field">
+                    <label for="message" data-i18n="message">
+                        Message
+                    </label>
+
+                    <textarea id="message" name="message"
+                              rows="5" maxlength="5000"
+                              data-placeholder="messagePlaceholder"
+                              placeholder="Tell us about your project..."
+                              required></textarea>
+                </div>
+
+                <label class="consent">
+                    <input type="checkbox" required>
+
+                    <span data-i18n="consent">
+                            I agree to NexBot and FormSubmit processing
+                            my contact details to respond to my inquiry.
+                        </span>
+                </label>
+
+                <button type="submit" class="button primary submit"
+                        data-i18n="send">
+                    Send message ↗
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="NexBot">
+        </a>
+
+        <p>
+            © <span id="year">2026</span> NexBot.
+            <span data-i18n="rights">All rights reserved.</span>
+        </p>
+
+        <a href="#home" data-i18n="backToTop">
+            Back to top ↑
+        </a>
+
+    </div>
+</footer>
+
+</body>
+</html>
